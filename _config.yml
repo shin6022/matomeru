@@ -14,7 +14,7 @@ operator_name: "shin6022"
 policy_established: "2026年9月30日"
 policy_revised: "2026年9月30日"
 # App Store 公開後に App Store のURLを入れると、トップにボタンが出る
-app_store_url: ""
+app_store_url: "https://apps.apple.com/jp/app/id6816102084"
 # ─────────────────────────────────────────────
 
 markdown: kramdown
