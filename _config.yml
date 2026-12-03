@@ -17,6 +17,10 @@ policy_revised: "2026年9月30日"
 app_store_url: "https://apps.apple.com/jp/app/id6816102084"
 # ─────────────────────────────────────────────
 
+# 検索エンジン向けに /sitemap.xml を出す (GitHub Pages が標準で対応しているプラグイン)
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 kramdown:
   input: GFM
