@@ -48,6 +48,11 @@ description: 子どもの写真、選ばなくてもアルバムになる。数�
 
 詳しくは次のページをご覧ください。
 
+- [子どもの写真が多すぎて、フォトブックの写真を選べないときは？]({{ '/guide/too-many-photos.html' | relative_url }})
+- [フォトブックの作り方にはどんな違いがありますか？]({{ '/guide/ways-to-make.html' | relative_url }})
+- [めくりえで作ったページを、しまうまプリントのフォトブックで注文するには？]({{ '/guide/shimauma-print.html' | relative_url }})（本アプリは、しまうまプリントの運営会社とは関係ありません）
+- [写真をアップロードせずに作れますか？]({{ '/guide/no-upload.html' | relative_url }})
+- [1年分・卒園までの写真に使えますか？]({{ '/guide/yearly-album.html' | relative_url }})
 - [サポート・よくある質問]({{ '/support.html' | relative_url }})
 - [プライバシーポリシー]({{ '/privacy.html' | relative_url }})
 

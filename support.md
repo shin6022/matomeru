@@ -43,6 +43,8 @@ description: iOSアプリ「めくりえ」のお問い合わせ窓口とよく�
 
 本アプリから直接注文する機能はありません。サービスの仕様は変わることがあるので、注文の前に、お使いのサービスのサイズと推奨画素数をご確認ください。
 
+しまうまプリントで注文する手順は「[めくりえで作ったページを、しまうまプリントのフォトブックで注文するには？]({{ '/guide/shimauma-print.html' | relative_url }})」をご覧ください。
+
 本アプリは個人が開発したもので、各フォトブックサービスの運営会社とは関係ありません。
 
 </details>
@@ -127,4 +129,9 @@ iOS 18 以降に対応しています。
 
 ## 関連ページ
 
+- [子どもの写真が多すぎて、フォトブックの写真を選べないときは？]({{ '/guide/too-many-photos.html' | relative_url }})
+- [フォトブックの作り方にはどんな違いがありますか？]({{ '/guide/ways-to-make.html' | relative_url }})
+- [めくりえで作ったページを、しまうまプリントのフォトブックで注文するには？]({{ '/guide/shimauma-print.html' | relative_url }})（本アプリは、しまうまプリントの運営会社とは関係ありません）
+- [写真をアップロードせずに作れますか？]({{ '/guide/no-upload.html' | relative_url }})
+- [1年分・卒園までの写真に使えますか？]({{ '/guide/yearly-album.html' | relative_url }})
 - [プライバシーポリシー]({{ '/privacy.html' | relative_url }})
